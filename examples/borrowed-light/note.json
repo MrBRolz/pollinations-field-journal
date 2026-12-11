@@ -1,0 +1,15 @@
+{
+  "title": "Borrowed light",
+  "subtitle": "An imagined note from a yellow notebook",
+  "language": "en",
+  "caption": "Imagined scene, not a botanical observation. This illustration was generated with Pollinations during an earlier basic quest and reused here.",
+  "alt": "Two small green plants appear to grow through the cover of a yellow notebook on a sunlit wooden table.",
+  "imageModel": "black-forest-labs/flux.1-schnell",
+  "imagePrompt": "Original prompt not retained in this repository. Reused prior Pollinations output: https://media.pollinations.ai/67afca3203c7b4b2081bb599e006a407f29d9a63492f31ae240ab105a591b7e7",
+  "audioTranscript": "",
+  "paragraphs": [
+    "A little green interrupts the blank page. The notebook has become a tiny garden, its cover holding two impossible beginnings.",
+    "The long shadows point out of the scene. I imagine turning the page tomorrow to find a forest of pencil-sized stems.",
+    "A real-world question to try: place a seedling near a window and sketch the direction of its newest leaf at the same time each morning."
+  ]
+}
